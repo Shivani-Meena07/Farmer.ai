@@ -1,4 +1,4 @@
-# Farmer.AI  
+## Farmer.AI  
 AI-Based Crop Disease Detection & Advisory System
 
 ---
